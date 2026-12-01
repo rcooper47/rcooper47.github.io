@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{ page.title | default: site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+</head>
+<body>
+
+  <div class="sidebar">
+    <div class="logo-title">
+      <div class="title">
+        <div class="profile-oval">photo</div>
+        <h3><a href="{{ '/' | relative_url }}">{{ site.author }}</a></h3>
+        <div class="description">
+          <p>{{ site.tagline }}</p>
+        </div>
+      </div>
+    </div>
+    <ul class="social-links">
+      <li><a href="{{ site.social.linkedin }}" rel="me" aria-label="Linkedin"><i class="fab fa-linkedin fa-2x"></i></a></li>
+      <li><a href="{{ site.social.github }}" rel="me" aria-label="GitHub"><i class="fab fa-github fa-2x"></i></a></li>
+      <li><a href="{{ site.social.email }}" rel="me" aria-label="e-mail"><i class="fas fa-envelope fa-2x"></i></a></li>
+    </ul>
+    <div class="footer">
+      <div class="by_farbox">{{ site.copyright }}</div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="page-top">
+      <ul class="nav" id="navMenu">
+        {% for item in site.nav %}
+          <li><a {% if page.url == item.url %}class="current" {% endif %}href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    <div class="content">
+      <div class="post">
+        {{ content }}
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

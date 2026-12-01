@@ -1,0 +1,26 @@
+title: portfolio
+description: I write code | New York City
+
+# Identity — change once, applies to every page
+author: Ryan
+tagline: I write code | New York City
+copyright: "&copy; rc 2026"
+
+# Social links (sidebar icons)
+social:
+  linkedin: https://linkedin.com/in/ryan-coop/
+  github: "#"
+  email: "#"
+
+# Top navigation — order and labels live here
+nav:
+  - { title: "/about", url: "/" }
+  - { title: "/work",  url: "/work.html" }
+  - { title: "/site",  url: "/site.html" }
+  - { title: "/fun",   url: "/fun.html" }
+
+# Don't copy these into the built site
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
